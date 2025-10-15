@@ -1,0 +1,18 @@
+package com.bablu.Model;
+
+import jakarta.persistence.Entity;
+
+@Entity
+public class UserModel {
+    private String username;
+    private String password;
+    private String role;
+
+    public UserModel(String username, String password, String role) {
+        this.username = username;
+        this.password = password;
+        this.role = role;
+    }
+
+    // getters
+}

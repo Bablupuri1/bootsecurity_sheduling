@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SpringBoot_EecDemo&apos; to &apos;SpringBootSecuritymanualConfig&apos;" description="Rename resource &apos;SpringBoot_EecDemo&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/SpringBoot_EecDemo" name="SpringBootSecuritymanualConfig" stamp="1754581377000" updateReferences="true"/>
+</session>

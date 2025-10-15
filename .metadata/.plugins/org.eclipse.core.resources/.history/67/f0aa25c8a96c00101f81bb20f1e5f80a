@@ -1,0 +1,19 @@
+package com.Demo.ShedulingExample;
+
+import org.springframework.scheduling.annotation.Scheduled;
+import org.springframework.stereotype.Service;
+
+@Service
+public class BankApplication {
+	
+	
+	@Scheduled(fixedRate = 5000)
+	public void DeActivitateAccount()
+	{
+		
+		System.out.println("BankApplication.DeActivitateAccount()");
+	}
+	
+	
+	
+}

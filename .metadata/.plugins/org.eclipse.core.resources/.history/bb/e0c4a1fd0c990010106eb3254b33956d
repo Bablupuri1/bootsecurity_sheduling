@@ -1,0 +1,22 @@
+package com.bablu.Runners;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.CommandLineRunner;
+
+import com.bablu.GenrateJWT.JwtUtil;
+
+public class RunnersTest implements CommandLineRunner {
+
+	
+	@Autowired
+	JwtUtil jwtUtil;
+	public RunnersTest() {
+		// TODO Auto-generated constructor stub
+	}
+
+	@Override
+	public void run(String... args) throws Exception {
+
+	}
+
+}

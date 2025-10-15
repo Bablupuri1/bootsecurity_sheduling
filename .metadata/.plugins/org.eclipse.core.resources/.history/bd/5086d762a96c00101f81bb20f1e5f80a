@@ -1,0 +1,16 @@
+package com.Demo.ShedulingExample;
+
+import org.springframework.stereotype.Service;
+
+@Service
+public class BankApplication {
+	
+
+	public void DeActivitateAccount()
+	{
+		
+	}
+	
+	
+	
+}

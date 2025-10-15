@@ -1,0 +1,33 @@
+package com.example.demo.ServiceIMPL;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import com.example.demo.Repo.PersonRepo;
+
+import jakarta.transaction.Transactional;
+
+
+
+public class PersonIMPL {
+
+	
+	
+	
+	@Autowired
+	PersonRepo personRepo;
+	public PersonIMPL() {
+		// TODO Auto-generated constructor stub
+	}
+	
+	
+
+@Transactional
+public void deletePersonsByFriends(List<String> friendNames) {
+	personRepo.deletePersonsByFriendNames(friendNames);
+}
+
+
+
+}
